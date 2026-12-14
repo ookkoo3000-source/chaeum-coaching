@@ -673,3 +673,37 @@ a.tcard:hover { transform: translateY(-3px); border-color: var(--accent); }
 }
 @media (max-width: 640px) { .xp .section { padding: 60px 0; } }
 @media (max-width: 520px) { .xp .grid-4 { grid-template-columns: 1fr; } .xp .card { padding: 20px; } }
+
+/* 지점 상세 페이지(.ctr) · 글 하단 지점 박스(.post-branch) · 센터 찾기 상세 링크 */
+.ctr-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.ctr .ctr-info { display: grid; gap: 0; padding: 6px 24px; margin: 0; }
+.ctr .ctr-row { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule-soft); }
+.ctr .ctr-row:last-child { border-bottom: 0; }
+.ctr .ctr-row dt { font-weight: 700; color: var(--ink); font-size: 14.5px; }
+.ctr .ctr-row dd { margin: 0; color: var(--ink-soft); font-size: 15px; line-height: 1.7; }
+.ctr .ctr-sch h3 small { font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--accent-ink); font-weight: 600; margin-left: 6px; }
+.ctr .ctr-sch ul li { margin-bottom: 8px; }
+.ctr .ctr-sch ul li b { color: var(--ink); font-weight: 700; }
+.ctr .ctr-also { display: block; font-size: 12.5px; color: var(--ink-faint); margin-top: 2px; }
+.ctr .ctr-also a { color: var(--accent-ink); text-decoration: none; font-weight: 600; }
+.ctr-tw { overflow-x: auto; background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; box-shadow: var(--shadow-sm); }
+.ctr-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 460px; }
+.ctr-table th, .ctr-table td { padding: 13px 18px; text-align: left; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.ctr-table thead th { font-size: 13px; color: var(--ink-faint); font-weight: 600; background: var(--paper-2); }
+.ctr-table tbody tr:last-child th, .ctr-table tbody tr:last-child td { border-bottom: 0; }
+.ctr-table tbody th { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.ctr-table td { color: var(--ink-soft); }
+.ctr-table small { color: var(--ink-faint); }
+.ctr-no { color: var(--ink-faint); }
+.ctr .note a { color: var(--accent-ink); font-weight: 700; }
+.ctr-disc { font-size: 12.5px; color: var(--band-soft); margin-top: 26px !important; }
+@media (max-width: 640px) { .ctr .ctr-row { grid-template-columns: 1fr; gap: 4px; } }
+.post-branch { margin: 40px 0 0; padding: 24px; background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 14px; }
+.post-branch .pb-k { font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--accent-ink); font-weight: 600; letter-spacing: .06em; }
+.post-branch h3 { margin-top: 6px; font-size: 1.15rem; }
+.post-branch h3 a { color: inherit; text-decoration: none; }
+.post-branch p { margin-top: 8px; color: var(--ink-soft); font-size: 14.5px; }
+.post-branch .btn { margin-top: 14px; }
+.center-card h3 a { color: inherit; text-decoration: none; }
+.center-card h3 a:hover { color: var(--accent-ink); }
+.center-card .cc-more { display: block; margin-top: 14px; font-size: 13.5px; font-weight: 700; color: var(--accent-ink); text-decoration: none; }
