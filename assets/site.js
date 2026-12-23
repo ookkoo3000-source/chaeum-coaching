@@ -91,7 +91,7 @@
       var done = document.createElement("div");
       done.className = "form-done";
       done.setAttribute("role", "status");
-      done.innerHTML = '<h3>신청이 접수되었습니다</h3><p>담당자가 평일 10:00–19:00에 순서대로 연락드립니다.<br>급하시면 <a href="tel:+821031315305">010-3131-5305</a>로 전화 주세요.</p><p class="no">접수번호 ' + id + "</p>";
+      done.innerHTML = '<h3>신청이 접수되었습니다</h3><p>담당자가 순서대로 연락드립니다.<br>급하시면 <a href="tel:+821020685776">010-2068-5776</a>로 전화 주세요.</p><p class="no">접수번호 ' + id + "</p>";
       kids.forEach(function (k) { k.hidden = true; });
       form.appendChild(done);
       document.body.classList.remove("typing");
@@ -100,7 +100,7 @@
         if (ok) { form.reset(); return; }
         form.removeChild(done);
         kids.forEach(function (k) { k.hidden = false; });
-        showErr("전송이 되지 않았습니다. 입력하신 내용은 그대로 있으니 다시 눌러 주시거나 010-3131-5305로 전화 주세요.");
+        showErr("전송이 되지 않았습니다. 입력하신 내용은 그대로 있으니 다시 눌러 주시거나 010-2068-5776로 전화 주세요.");
       });
     });
   });
